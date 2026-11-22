@@ -1,4 +1,6 @@
+<h1 align="center">
 # Secured Smart DC Energy Meter
+</h1>
 
 <p align="center">
 	<img src="https://img.shields.io/badge/ESP32-IoT%20Edge%20Device-1f7a8c?style=for-the-badge" alt="ESP32 badge" />
