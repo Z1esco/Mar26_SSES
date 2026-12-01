@@ -1,3 +1,59 @@
+<div align="center">
+
+# ⚡ Secured Smart DC Energy Meter
+
+### An ESP32 energy-monitoring and telemetry project.
+
+**Academic IoT prototype combining local measurement, Blynk displays and MQTT/Mobius telemetry.**
+
+![Project](https://img.shields.io/badge/project-Mar26_SSES-2563eb) ![Stack](https://img.shields.io/badge/stack-ESP32%2520%25C2%25B7%2520Arduino%2520C%252B%252B%2520%25C2%25B7%2520MQTT%2520%25C2%25B7%2520oneM2M-334155)
+
+[Why this project?](#why-this-project) · [Quick start](#quick-start) · [Requirements](#requirements) · [Safety](#safety-first) · [Full guide](#detailed-guide)
+
+</div>
+
+---
+
+## Why this project?
+
+Academic IoT prototype combining local measurement, Blynk displays and MQTT/Mobius telemetry.
+
+## Quick start
+
+Open Code/SmartDCMeter1.ino.ino in the Arduino IDE; configure placeholders and deploy to your board.
+
+### Requirements
+
+ESP32, Arduino toolchain, configured network and backend
+
+## Safety first
+
+The prototype uses WiFiClientSecure::setInsecure(); that disables TLS certificate validation and must not be presented as production-safe.
+
+See [the security policy](SECURITY.md) for reporting and security expectations.
+
+## Help
+
+<details>
+<summary><b>📖 Where is the full setup and feature documentation?</b></summary>
+
+See the detailed guide below. Its existing commands and technical details are retained for continuity.
+
+</details>
+
+<details>
+<summary><b>🧰 What does this repository include?</b></summary>
+
+The detailed guide describes the current components, commands, project structure and documented limitations.
+
+</details>
+
+## Project layout
+
+See the detailed guide below for the original repository-specific structure and file references.
+
+## Detailed guide
+
 <h1 align="center">
 # Secured Smart DC Energy Meter
 </h1>
